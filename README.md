@@ -1,6 +1,3 @@
-Here is the final copy-paste version. Just copy and paste it into your `README.md` on GitHub:
-
----
 Student Performance Prediction - End to End ML Project
 
 This is an End-to-End Machine Learning Project that predicts a student's Math Score based on Gender, Ethnicity, Parental Education, Lunch Type, Test Preparation, Reading Score and Writing Score.
